@@ -48,12 +48,12 @@
   "num_test": 10000,
   "best_epoch": 98,
   "best_val_acc": 0.6244,
-  "clean_train_loss_best_checkpoint": 0.04691770285367966,
+  "clean_train_loss_best_checkpoint": 0.04692411682009697,
   "clean_train_acc_best_checkpoint": 1.0,
-  "clean_gap_train_val": 0.37560000000000004,
-  "test_evaluated": false,
-  "test_loss_best_checkpoint": null,
-  "test_acc_best_checkpoint": null,
+  "clean_gap_train_val": 0.37639999999999996,
+  "test_evaluated": true,
+  "test_loss_best_checkpoint": 1.3383888719558716,
+  "test_acc_best_checkpoint": 0.6283,
   "metrics_path": "results/third_presentation/screening/pretrained/cifar100/resnet50/k20/simmixup/class_agnostic_k40_r1-10/e100_s0_t0_c7541a575/metrics.csv",
   "best_model_path": "results/third_presentation/screening/pretrained/cifar100/resnet50/k20/simmixup/class_agnostic_k40_r1-10/e100_s0_t0_c7541a575/checkpoint_best.pt",
   "runtime": {
@@ -73,5 +73,25 @@
     "slurm_job_id": "332845",
     "slurm_job_name": "srp-resnet",
     "hostname": "stud-000"
+  },
+  "validation_loss_best_checkpoint": 1.3703383556365967,
+  "validation_acc_recomputed": 0.6236,
+  "evaluation_runtime": {
+    "recorded_at_utc": "2026-12-02T17:53:41.587252+00:00",
+    "git_commit": "1b8d75f094595eb1e7bde27dbf7fb5d8cbeee98d",
+    "git_dirty": false,
+    "git_dirty_scope": "tracked_files_only",
+    "python": "3.11.17",
+    "python_executable": "/home/valderrama/miniconda3/envs/srp-augmentation/bin/python",
+    "platform": "Linux-6.8.0-31-generic-x86_64-with-glibc2.39",
+    "pytorch": "2.7.0+cu128",
+    "torchvision": "0.22.0+cu128",
+    "cuda_runtime": "12.8",
+    "cudnn": 90701,
+    "device": "cuda",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+    "slurm_job_id": "413376",
+    "slurm_job_name": "srp-resnet",
+    "hostname": "gpu-211"
   }
 }
