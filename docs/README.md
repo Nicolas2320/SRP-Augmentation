@@ -1,7 +1,7 @@
 # Documentation Index
 
 This directory contains current operating documentation, generated evidence,
-and historical project records. Last reviewed: 2026-11-19.
+and historical project records. Last reviewed: 2026-12-10.
 
 ## Current Guides
 
@@ -9,7 +9,7 @@ and historical project records. Last reviewed: 2026-11-19.
 |---|---|---|
 | [Architecture](architecture.md) | Code layout, data flow, training flow, and artifacts | Current |
 | [Reproducibility](reproducibility.md) | Environment, verification, and reproduction commands | Current |
-| [ISMLL cluster workflow](cluster_workflow.md) | GitHub synchronization, Slurm execution, monitoring, and artifact policy | Current |
+| [ISMLL cluster workflow](cluster_workflow.md) | Complete cluster setup, Slurm execution, monitoring, troubleshooting, and thesis reproducibility guide | Current |
 | [Third-presentation job matrix](third_presentation_job_matrix.md) | Supervisor-aligned experiment priorities, job counts, gates, and reporting plan | Executed plan |
 | [ResNet50 comparison v1](resnet_comparison_v1.md) | Fixed protocol, run matrix, and known deviations | Current |
 | [Project status](project_status.md) | Evidence inventory, verified results, gaps, and next work | Current |
